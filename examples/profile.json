@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "full_name": "Jane Alice Doe",
+    "birth_name": "Jane Alice Smith",
+    "nickname": "Janie",
+    "birthday": "1998-07-21",
+    "languages": ["English", "Arabic"]
+  },
+  "family": {
+    "partner": ["Mark Doe"],
+    "former_partners": [],
+    "parents": ["Robert Doe", "Susan Doe"],
+    "siblings": ["Tom Doe", "Emily Doe"],
+    "children": ["Alex Doe"],
+    "grandparents": [],
+    "other_relatives": []
+  },
+  "work": {
+    "company": "Acme",
+    "company_aliases": ["ACME Corp", "AcmeCo"],
+    "job_title": "Software Engineer",
+    "department": "Platform",
+    "employee_id": null,
+    "office": "London"
+  },
+  "education": {
+    "school": "Example University",
+    "degree": "Computer Science",
+    "graduation_year": 2020
+  },
+  "location": {
+    "city": "Manchester",
+    "country": "United Kingdom",
+    "postcode": null,
+    "place_of_birth": "Liverpool"
+  },
+  "pets": [
+    {"name": "Rex", "species": "dog"}
+  ],
+  "interests": {
+    "hobbies": ["football", "gaming", "photography"],
+    "favorite_team": ["Liverpool FC"],
+    "favorite_music": ["rock", "jazz"],
+    "favorite_games": ["Chess"],
+    "favorite_colors": ["blue"],
+    "favorite_food": ["pizza"]
+  },
+  "online": {
+    "handles": ["janie98", "janedoe"],
+    "usernames": []
+  },
+  "dates": {
+    "anniversary": null,
+    "other_important_dates": ["2019-06-15"]
+  },
+  "custom": {
+    "motto": "Never give up",
+    "club": "Manchester Chess Club",
+    "extra_words": ["liverpool", "blue", "rex"]
+  }
+}
