@@ -20,11 +20,13 @@ legal advice.
 
 ## Install
 
-No external dependencies — standard library only.
-
 ```bash
-uv sync          # or just run with plain python3, no install needed
+git clone https://github.com/nwalipaul0911/gnpass.git
+cd gnpass
+uv sync
 ```
+
+No external dependencies — standard library only.
 
 ## Usage
 
